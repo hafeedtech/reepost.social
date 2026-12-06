@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="theme-color"
+      content="#050817"
+      media="(prefers-color-scheme: dark)"
+    />
+    <meta
+      name="theme-color"
+      content="#f4f7ff"
+      media="(prefers-color-scheme: light)"
+    />
+    <meta
+      name="description"
+      content="reepost.social — un réseau social branché sur Bluesky et l’AT Protocol. Bientôt."
+    />
+    <script>
+      // Applies the saved language and theme before first paint (keys and
+      // codes shared with src/preferences.ts); the app takes over on boot.
+      try {
+        var root = document.documentElement
+        var theme = localStorage.getItem('reepost.theme')
+        if (theme === 'light' || theme === 'dark') root.dataset.theme = theme
+        var locale = localStorage.getItem('reepost.locale')
+        if (locale === 'fr' || locale === 'en') root.lang = locale
+        else if (!/^fr/i.test(navigator.language)) root.lang = 'en'
+      } catch (error) {}
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link href="/src/styles.css" rel="stylesheet" />
+    <title>reepost.social</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="./src/entry.ts"></script>
+  </body>
+</html>
