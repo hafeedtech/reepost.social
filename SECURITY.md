@@ -19,7 +19,7 @@ built from this repository. It has no account, no form and no database.
 
 Not in scope:
 
-- the services the site relies on: Cloudflare (hosting) and Google Fonts. Report a flaw in one of them to
+- the services the site relies on: Cloudflare (hosting), Umami (audience measurement) and Google Fonts. Report a flaw in one of them to
   its owner;
 - anything that degrades the site for its visitors: denial of service, or
   automated scans at a high rate.
