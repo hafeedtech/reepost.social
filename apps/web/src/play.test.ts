@@ -43,7 +43,9 @@ layer(KeyValueStore.layerMemory.pipe(Layer.provideMerge(TestHost.layer())), {
         )
         .toExist()
       yield* play
-        .expect(Locator.text('Propulsé par l’AT Protocol · © reepost.social'))
+        .expect(
+          Locator.text('Propulsé par l’AT Protocol · ©\u00a0reepost.social'),
+        )
         .toExist()
       yield* play.expect(button('FR')).toHaveAttribute('aria-pressed', 'true')
       yield* play.expect(button('Passer en mode clair')).toExist()

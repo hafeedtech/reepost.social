@@ -357,6 +357,9 @@ body {
   font-size: 0.75rem;
   letter-spacing: 0.025em;
   color: var(--fg-subtle);
+  /* On a phone the footer takes two lines: of even length, so that the link
+     is not left alone on the second one. */
+  text-wrap: balance;
 }
 
 /* A link, not a note: brighter than the text around it, and underlined so
@@ -591,6 +594,15 @@ body {
 }
 
 .splash[data-motion='paused'] .reveal {
+  opacity: 1 !important;
+  translate: 0 0 !important;
+}
+
+/* A block that holds the keyboard focus is shown at once, even before its
+   turn to appear: the footer link can be reached while still invisible.
+   The animation itself is left alone: removing it would replay it when the
+   focus leaves. */
+.reveal:focus-within {
   opacity: 1 !important;
   translate: 0 0 !important;
 }
