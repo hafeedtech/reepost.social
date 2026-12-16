@@ -16,7 +16,8 @@ The source with JSDoc in [`apps/web/node_modules/effect/src/ui/`](./apps/web/nod
   - a task calls its binaries by path (`node_modules/.bin/vite`), since nothing puts them on the `PATH`. Not through `pnpm exec`: on a machine with proto, moon puts proto's shims first on the `PATH`, and its pnpm shim refuses to run until proto has installed the version of `packageManager` itself;
   - moon does not install the dependencies: run `pnpm install` yourself after a pull;
   - moon does not read the `package.json` files: a project that uses another one declares it twice, as a `workspace:*` dependency and in `dependsOn` (`moon.yml`).
-- To add a project: its folder under `apps/` or `packages/`, a `package.json`, a `moon.yml`, then `pnpm install`. In the dev container, a project also needs its own `node_modules` volume (`.devcontainer/devcontainer.json`).
+- To add a project: its folder under `apps/` or `packages/`, a `package.json` (with the `license` field of the others), a `moon.yml`, then `pnpm install`. In the dev container, a project also needs its own `node_modules` volume (`.devcontainer/devcontainer.json`).
+- License: the code is under `AGPL-3.0-only` (`LICENSE`). The name reepost.social and its logo are not licensed as a brand (see the README). Do not add code whose license the AGPL does not accept.
 
 ## Commits
 
