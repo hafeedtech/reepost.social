@@ -246,8 +246,20 @@ const progress = <M>(h: Html.H<M>, t: Translation) =>
     .attr('aria-valuetext', t.progressValue)
     .children(h.div.class('progress__bar'))
 
+// The public repository of the site. Its code is under the AGPL, which wants
+// whoever uses the site to be offered its source: hence a link on the page.
+const SOURCE_CODE_URL = 'https://github.com/hafeedtech/reepost.social'
+
 const footer = <M>(h: Html.H<M>, t: Translation) =>
-  h.footer.class('footer reveal reveal--5').children(t.footer)
+  h.footer
+    .class('footer reveal reveal--5')
+    .children(
+      `${t.footer} · `,
+      h.a
+        .class('footer__link')
+        .attr('href', SOURCE_CODE_URL)
+        .children(t.sourceCode),
+    )
 
 // APP
 

@@ -67,6 +67,20 @@ describe('view', () => {
     }),
   )
 
+  it.effect('the footer links to the source code, in the chosen language', () =>
+    Effect.gen(function* () {
+      const s = yield* HtmlScene.make(App, preferences)
+      s.given(frenchDarkModel)
+        .expect(HtmlLocator.role('link', { name: 'Code source' }))
+        .toHaveAttribute('href', 'https://github.com/hafeedtech/reepost.social')
+        .click(button('EN'))
+        .resolve(SavePreferences, Component.noop)
+        .resolve(SyncDocument, undefined)
+        .expect(HtmlLocator.role('link', { name: 'Source code' }))
+        .toHaveAttribute('href', 'https://github.com/hafeedtech/reepost.social')
+    }),
+  )
+
   it.effect('the theme toggle offers the opposite mode', () =>
     Effect.gen(function* () {
       const s = yield* HtmlScene.make(App, preferences)

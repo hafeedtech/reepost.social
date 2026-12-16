@@ -8,6 +8,7 @@ export type Translation = Readonly<{
   progressLabel: string
   progressValue: string
   footer: string
+  sourceCode: string
   megaphoneLabel: string
   languageLabel: string
   switchToDark: string
@@ -28,6 +29,7 @@ const french: Translation = {
   progressLabel: 'Développement en cours',
   progressValue: 'En cours',
   footer: 'Propulsé par l’AT Protocol · © reepost.social',
+  sourceCode: 'Code source',
   megaphoneLabel: 'Monter le son du mégaphone',
   languageLabel: 'Langue',
   switchToDark: 'Passer en mode sombre',
@@ -48,6 +50,7 @@ const english: Translation = {
   progressLabel: 'Development in progress',
   progressValue: 'In progress',
   footer: 'Powered by the AT Protocol · © reepost.social',
+  sourceCode: 'Source code',
   megaphoneLabel: 'Turn up the megaphone',
   languageLabel: 'Language',
   switchToDark: 'Switch to dark mode',

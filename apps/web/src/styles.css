@@ -359,6 +359,27 @@ body {
   color: var(--fg-subtle);
 }
 
+/* A link, not a note: brighter than the text around it, and underlined so
+   that colour is not the only thing that tells it apart. */
+.footer__link {
+  color: var(--fg-muted);
+  white-space: nowrap;
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+  transition: color 200ms ease;
+}
+
+.footer__link:hover {
+  color: var(--fg);
+}
+
+.footer__link:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+  border-radius: 2px;
+  color: var(--fg);
+}
+
 /* TOOLBAR: language switch and theme toggle */
 
 .toolbar {
