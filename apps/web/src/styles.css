@@ -56,7 +56,9 @@
     --accent-start: #2d388a;
     --accent-end: #0a8fd0;
     --track: rgb(45 56 138 / 0.12);
-    --focus: rgb(0 120 200 / 0.55);
+    /* Opaque: at 55% the ring was 2:1 on this background, under the 3:1 a
+       focus indicator needs. */
+    --focus: rgb(0 120 200);
     --control-bg: rgb(255 255 255 / 0.7);
     --control-border: rgb(45 56 138 / 0.16);
     --control-fg: rgb(11 18 56 / 0.7);
@@ -81,7 +83,9 @@
   --accent-start: #2d388a;
   --accent-end: #0a8fd0;
   --track: rgb(45 56 138 / 0.12);
-  --focus: rgb(0 120 200 / 0.55);
+  /* Opaque: at 55% the ring was 2:1 on this background, under the 3:1 a
+     focus indicator needs. */
+  --focus: rgb(0 120 200);
   --control-bg: rgb(255 255 255 / 0.7);
   --control-border: rgb(45 56 138 / 0.16);
   --control-fg: rgb(11 18 56 / 0.7);
